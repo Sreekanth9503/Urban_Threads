@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/cloth.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header class="container-fluid  sticky-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center w-100">
+                    <a href="#" class="navbar-brand d-inline-block mb-0">
+                    <img src="assets/logo.png" class="w-25" alt="">
+                    </a>
+                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#categories" class="nav-link">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#details" class="nav-link">Details</a>
+                    </li>
+                     <li class="nav-item">
+                        <a href="#reviews" class="nav-link">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#more" data-bs-toggle="offcanvas" class="nav-link">More</a>
+                    </li>
+                </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!---offcanvas starts here--->
+        <div class="offcanvas offcanvas-start text-bg-secondary fw-bold" id="more">
+            <div class="offcanvas-header">
+                <h4>Follow for More</h4>
+            </div>
+            <div class="offcanvas-body">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum quod asperiores, nihil necessitatibus aperiam enim accusantium quibusdam ullam est a nostrum! Impedit modi eum officiis consequatur numquam vero facilis accusamus.</p>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ab inventore praesentium itaque est dicta deleniti eius nemo maxime iste ullam assumenda, repellendus dolor blanditiis, fugit laboriosam necessitatibus eos possimus rerum.</p>
+            </div>
+        </div>
+    <!---offcanvas starts here--->
+
+
+    <section class="carousel slide" data-bs-ride="carousel" id="Mainslide">
+        <div class="carousel-indicators">
+            <button data-bs-target="#Mainslide" data-bs-slide-to="0" class="active"></button>
+            <button data-bs-target="#Mainslide" data-bs-slide-to="1"></button>
+            <button data-bs-target="#Mainslide" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="3000">
+                <img src="assets/banner-1.webp" class="w-100" alt="">
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="assets/banner-2.jpg" class="w-100" alt="">
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="assets/banner-3.jpeg" class="w-100" alt="">
+            </div>
+        </div>
+        <button class="carousel-control-prev" data-bs-target="#Mainslide" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" data-bs-target="#Mainslide" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </section>
+    <section class="container pt-5" id="about">
+        <div class="row">
+            <div class="col-lg-8">
+               <em><h1 class="mb-3">Urban <span class="text-success">Threads</span></h1></em>
+               <p>At Urban Trends, we believe fashion is more than just clothing – it’s a reflection of personality, confidence, and lifestyle. Our store was created with a vision to redefine men’s fashion by bringing together timeless elegance and modern style. We aim to provide clothing that not only looks good but also feels comfortable and durable.</p>
+                <p>Explore our range of suits, shirts, trousers, and accessories that cater to diverse tastes and occasions. Our commitment to quality ensures that each piece is crafted with attention to detail, using premium fabrics that offer both durability and comfort. Stay ahead in the fashion game with Men’s Fashions – where style meets sophistication.</p>
+                <p>Casual wear is all about comfort with style, and that’s exactly what we focus on. From soft cotton t-shirts and trendy polos to durable denim and cozy hoodies, our casual collection ensures you look effortlessly stylish in every moment. Perfect for college, travel, or a weekend outing, our range makes fashion easy and practical.</p>
+                <p>At Urban Trends, we don’t just sell clothes – we help you express your individuality. Our designs are inspired by today’s fast-moving lifestyle, blending practicality with sophistication. From trendy casuals to classic formals, our collection is built to keep you looking confident and stylish wherever you go. </p>
+                <h4 class="text-dark">“Style, quality, and affordability – because you deserve it all.”</h4>
+            </div>
+            <div class="col-lg-4 mt-3">
+                <img src="assets/img1.jpg" class="w-100 " alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="container text-center" id="categories">
+        <h2 class="pt-5">Shop by Categories</h2>                      
+        <strong><p>From casual to classic – fashion for every man.</p></strong>
+        <div class="row">
+            <div class="col-md-6 col-lg-4 col-xl-3 mt-3">
+                <div class="card mt-3">
+                    <img src="assets/img2.avif" alt="">
+                    <div class="card-body">
+                        <h3>Shirts</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 mt-3">
+                <div class="card mt-3">
+                    <img src="assets/img3.avif" alt="">
+                    <div class="card-body">
+                        <h4>Kids wear</h4>
+                        <p class=""></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4 col-xl-3 mt-3">
+                <div class="card mt-3">
+                    <img src="assets/img4.avif" alt="">
+                    <div class="card-body">
+                        <h4>Pants</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 mt-3">
+                <div class="card mt-3">
+                    <img src="assets/img5.avif" alt="">
+                    <div class="card-body">
+                        <h4>Western wear</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container text-center" id="categories">
+        <h2 class="pt-5">Shop New Arrivals</h2>                      
+        <strong><p>From casual to classic – fashion for every man.</p></strong>
+        <div class="row">
+            <div class="col-md-6 col-lg-4 col-xl-3 mt-3">
+                <div class="card mt-3 text-center">
+                    <img src="assets/img-4.webp" alt="">
+                    <div class="card-body">
+                        <h3>T-Shirts</h3>
+                        <p>Western Casuals Beige Colour-Blocked Relaxed-Fit Cotton-Blend Polo T-Shirt</p>
+                        <p class="fw-bold">MRP : ₹ 1,299/-</p>
+                        <a href="#product-1" data-bs-toggle="modal" class="btn btn-sm btn-outline-primary">View</a>
+                        <a href="#form" data-bs-toggle="modal" class="btn btn-sm btn-outline-success ms-5">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 mt-3">
+                <div class="card mt-3">
+                    <img src="assets/img-2.webp" alt="">
+                    <div class="card-body">
+                        <h4>Kids wear</h4>
+                        <p>Hop Kids Off-White Waffle-Textured Cotton A-Line Dress</p>
+                        <p class="fw-bold">MRP : ₹ 899/-</p>
+                        <a href="#product-2" data-bs-toggle="modal" class="btn btn-sm btn-outline-primary">View</a>
+                        <a href="#form" data-bs-toggle="modal" class="btn btn-sm btn-outline-success ms-5">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 mt-3">
+                <div class="card mt-3">
+                    <img src="assets/img-1.webp" alt="">
+                    <div class="card-body">
+                        <h4>Western Wear</h4>
+                        <p>Bombay Paisley Brown Floral Cotton Tiered Dress with Jacket</p>
+                        <p class="fw-bold">MRP : ₹ 2,499/-</p>
+                        <a href="#product-3" data-bs-toggle="modal" class="btn btn-sm btn-outline-primary">View</a>
+                        <a href="#form" data-bs-toggle="modal" class="btn btn-sm btn-outline-success ms-5">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 mt-3">
+                <div class="card mt-3">
+                    <img src="assets/img-3.webp" alt="">
+                    <div class="card-body">
+                        <h4>Jeans</h4>
+                        <p>Nuon Blue Faded Slim-Fit Mid-Rise Jeans</p>
+                        <p class="fw-bold">MRP : ₹ 1,099/-</p>
+                        <a href="#product-4" data-bs-toggle="modal" class="btn btn-sm btn-outline-primary">View</a>
+                        <a href="#form" data-bs-toggle="modal" class="btn btn-sm btn-outline-success ms-5">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!---Modal starts here--->  
+        <div class="modal fade" id="product-1" data-bs-backdrop="static">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Product Details</h3>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <img src="assets/img-4.webp" class="w-100" alt="">
+                            </div>
+                            <div class="col-lg-6">
+                                <h3>T-Shirts</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam repellat aliquam inventore sequi consequuntur ipsa ex odio, nemo aut ad vitae atque officiis accusamus aliquid expedita reiciendis quaerat velit blanditiis.</p>
+                                <p class="fw-bold">MRP : ₹ 1,299/-</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-sm btn-outline-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="product-2" data-bs-backdrop="static">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Product Details</h3>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <img src="assets/img-2.webp" class="w-100" alt="">
+                            </div>
+                            <div class="col-lg-6">
+                                <h3>Kids Wear</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam repellat aliquam inventore sequi consequuntur ipsa ex odio, nemo aut ad vitae atque officiis accusamus aliquid expedita reiciendis quaerat velit blanditiis.</p>
+                                <p class="fw-bold">MRP : ₹ 899/-</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-sm btn-outline-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="product-3" data-bs-backdrop="static">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Product Details</h3>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <img src="assets/img-1.webp" class="w-100" alt="">
+                            </div>
+                            <div class="col-lg-6">
+                                <h3>Western Wear</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam repellat aliquam inventore sequi consequuntur ipsa ex odio, nemo aut ad vitae atque officiis accusamus aliquid expedita reiciendis quaerat velit blanditiis.</p>
+                                <p class="fw-bold">MRP : ₹ 2,499/-</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-sm btn-outline-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="product-4" data-bs-backdrop="static">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Product Details</h3>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <img src="assets/img-3.webp" class="w-100" alt="">
+                            </div>
+                            <div class="col-lg-6">
+                                <h3>Jeans</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam repellat aliquam inventore sequi consequuntur ipsa ex odio, nemo aut ad vitae atque officiis accusamus aliquid expedita reiciendis quaerat velit blanditiis.</p>
+                                <p class="fw-bold">MRP : ₹ 1,099/-</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-sm btn-outline-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!---Modal ends here--->
+        <!---Shopping form starts here--->
+        <div class="modal fade" id="form" data-bs-backdrop="static">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3 class="fw-bold">Booking Details</h3>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="">
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="form-floating">
+                                        <input type="text" placeholder="Enter name" class="form-control mb-3">
+                                        <label for="">Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="form-floating">
+                                        <input type="text" placeholder="Enter name" class="form-control mb-3">
+                                        <label for="">Number</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12">
+                                    <div class="form-floating">
+                                        <input type="text" placeholder="Enter name" class="form-control mb-3">
+                                        <label for="">Email</label>
+                                </div>
+                            </div>
+                            <div class="col-lg-12">
+                                <textarea name="" id="" class="form-control mb-3" rows="5" placeholder="Message"></textarea>
+                            </div>
+                            <div class="col-lg-12 mb-3">
+                                <button class="btn btn-primary w-100">Submit</button>
+                            </div>
+                        </form> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!----Shopping ends here--->
+    </section>
+    
+    <section class="container slide p-5" data-bs-ride="carousel" data-bs-interval="3000" id="reviews">
+        <h2 class="pt-5 text-center">Customer Reviews</h2>
+        <div class="carousel  text-center p-5">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                        <p>⭐️⭐️⭐️⭐️⭐️</p>
+                        <p>"Great quality clothes and excellent customer service. I found everything I needed for my wardrobe!"</p>
+                        <h5>- John D.</h5>                 
+                </div>
+                <div class="carousel-item">
+                        <p>⭐️⭐️⭐️⭐️⭐️</p>
+                        <p>"The variety of styles and sizes is impressive. I always find something that fits me perfectly."</p>
+                        <h5>- Michael S.</h5>               
+                </div>
+                <div class="carousel-item">
+                        <p>⭐️⭐️⭐️⭐️⭐️</p>
+                        <p>"The quality of clothes at Men’s Fashions is outstanding. The fabric feels premium and the fit is just perfect. I’ll definitely keep shopping here!"</p>
+                        <h5>- David R.</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container p-5"  id="details">
+        <h1 class="text-center">Details</h1>
+        <div class="row" style="border: 2px dotted black;">
+            <div class="col-md-4">
+                <h2 class="pt-5">Address</h2>
+                <div class="pt-3 text-secondary">
+                    <h5>Located in: Inorbit Mall Cyberabad</h5>
+                    <h5>Address: S No, 64, Inorbit Mall Rd,<br> Mind Space, Madhapur,<br> Hyderabad, Telangana 500081</h5>
+                    <h5>Hours: Open ⋅ Closes 10 pm</h5>
+                    <h5>Phone: 1800 889 8000</h5>
+                </div>
+            </div>
+            <div class="col-md-8 mt-5">
+                <form action="">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="form-floating">
+                                 <input type="text" placeholder="Enter name" class="form-control mb-3">
+                                 <label for="">Name</label>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="form-floating">
+                                 <input type="text" placeholder="Enter name" class="form-control mb-3">
+                                 <label for="">Number</label>
+                            </div>
+                        </div>
+                        <div class="col-lg-12">
+                            <div class="form-floating">
+                                 <input type="text" placeholder="Enter name" class="form-control mb-3">
+                                 <label for="">Email</label>
+                            </div>
+                        </div>
+                        <div class="col-lg-12">
+                            
+                            <textarea name="" id="" class="form-control mb-3" rows="5" placeholder="Message"></textarea>
+                           
+                        </div>
+                        <div class="col-lg-12 mb-3">
+                            <button class="btn btn-primary w-100">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="container-fluid text-bg-dark p-3 text-center font-arial mt-3">
+        <h4 class="h-50" style="font-size: 16px;">&copy; Sreekanth Naidu</h4>
+        <div class="social-icons " style="font-size: 20px;">
+            <i class="bi bi-instagram"></i>
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-whatsapp"></i>
+        </div>
+    </footer>
+</body>
+</html>
+
